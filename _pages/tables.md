@@ -20,7 +20,6 @@ The tables on this site were created with the use of Microsoft Access and Excel.
   </head>
   <body>
     <table id="NWemp"></table>
-
     <script>
       fetch('marriagerelations^Mperiods_NWemperorspreXW.csv')          // path relative to index.html
         .then(r => r.text())
@@ -29,13 +28,12 @@ The tables on this site were created with the use of Microsoft Access and Excel.
           const rows = text.trim().split('\n').map(r => r.split(','));
           const header = rows[0];
           const tbl = document.getElementById('tbl');
-
           tbl.innerHTML =
             '<tr>' + header.map(h => `<th>${h}</th>`).join('') + '</tr>' +
             rows.slice(1).map(row =>
               '<tr>' + row.map(c => `<td>${c}</td>`).join('') + '</tr>'
             ).join('');
         });
-    </script>
+    </script> 
   </body>
   </html>
