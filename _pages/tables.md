@@ -6,7 +6,7 @@ toc: false
 ---
 
 The tables on this site were created with the use of Microsoft Access and Excel. They compile data on individuals, families, and marriage alliances drawn from funerary epitaphs and official biographies.
-## Marriages of Northern Wei Emperors to Emperor Xiaowen (r. 471-499 CE)  
+## Marriages of Northern Wei Emperors prior to Emperor Xiaowen (r. 471-499 CE)  
 
 <table id="NWEmptbl" style="border-collapse: collapse;">
     <script>
