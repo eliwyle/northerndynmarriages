@@ -10,7 +10,7 @@ The tables on this site were created with the use of Microsoft Access and Excel.
 
 <table id="NWEmptbl" style="border-collapse: collapse;">
     <script>
-      fetch({{ "/files/marriagerelationsperiods_NWemperorspreXW.csv" | relative_url | jsonify }})
+      fetch({{ "/files/marriagerelations^Mperiods_NWemperorspreXW.csv" | relative_url | jsonify }})
         .then(r => {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.text();
