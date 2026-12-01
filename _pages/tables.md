@@ -7,6 +7,19 @@ toc: false
 
 The tables on this site were created with the use of Microsoft Access and Excel. They compile data on individuals, families, and marriage alliances drawn from funerary epitaphs and official biographies.
 ## Marriages of Northern Wei Emperors  
+  <html>
+  <head>
+    <meta charset="utf-8">
+    <title>Data viewer</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <style>
+      table { border-collapse: collapse; font-family: sans-serif; }
+      th, td { border: 1px solid #ddd; padding: 6px 10px; }
+      th { background: #f4f4f4; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <table id="NWEmp"></table>
 <script>
       Papa.parse('marriagerelations^Mperiods_NWemperorspreXW.csv', {
         download: true,
@@ -34,3 +47,5 @@ The tables on this site were created with the use of Microsoft Access and Excel.
         }
       });
     </script>
+ </body>
+  </html>
