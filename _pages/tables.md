@@ -33,7 +33,7 @@ The tables on this site were created with the use of Microsoft Access and Excel.
   <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
   <script>                                                                                                                  pdfjsLib.GlobalWorkerOptions.workerSrc =
       'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js';                                       
-    pdfjsLib.getDocument('/files/SixteenKingdomsrulingmarriages.pdf').promise.then(pdf => {
+    pdfjsLib.getDocument('files/SixteenKingdomsrulingmarriages.pdf').promise.then(pdf => {
       return pdf.getPage(1);
     }).then(page => {
       const canvas = document.getElementById('pdf');
