@@ -30,16 +30,18 @@ The tables on this site were created with the use of Microsoft Access and Excel.
 
   ---
 ## Marriages of Sixteen Kingdoms (300-450 CE) ruling families
- <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@latest/build/pdf.min.js"></script>
-  <canvas id="pdf"></canvas>
-  <script>
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+  <script>                                                                                                                  pdfjsLib.GlobalWorkerOptions.workerSrc =
+      'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js';                                       
     pdfjsLib.getDocument('/files/SixteenKingdomsrulingmarriages.pdf').promise.then(pdf => {
-      pdf.getPage(1).then(page => {
-        const canvas = document.getElementById('pdf');
-        const ctx = canvas.getContext('2d');
-        const vp = page.getViewport({ scale: 1.5 });
-        canvas.width = vp.width; canvas.height = vp.height;
-        page.render({ canvasContext: ctx, viewport: vp });
-      });
+      return pdf.getPage(1);
+    }).then(page => {
+      const canvas = document.getElementById('pdf');
+      const ctx = canvas.getContext('2d');
+      const vp = page.getViewport({ scale: 1.5 });
+      canvas.width = vp.width;
+      canvas.height = vp.height;
+      page.render({ canvasContext: ctx, viewport: vp });
     });
   </script>
+  <canvas id="pdf"></canvas>
