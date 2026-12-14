@@ -42,15 +42,15 @@ ________________________________________
 
 New England Association for Asian Studies Conference 
 
-"Across the Yangzi River: Unsettled Elite Families of the Northern and Southern Dynasties" (Nov 2026)
+	"Across the Yangzi River: Unsettled Elite Families of the Northern and Southern Dynasties" (Nov 2026)
 
 University of California Berkeley Dissertation 
 
-"Lineages and Empire: Network Analysis of Elite Marriage in Early Medieval China" (Aug 2026)
+	"Lineages and Empire: Network Analysis of Elite Marriage in Early Medieval China" (Aug 2026)
 
 Asia South Pacific Academic Conference
 
-"Khitan Sinification and Chinese Khitanization" (June 2011)
+	"Khitan Sinification and Chinese Khitanization" (June 2011)
 ________________________________________
 **FELLOWSHIPS & AWARDS**
 
