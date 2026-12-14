@@ -10,6 +10,7 @@ redirect_from:
 {% include base_path %}
 
 **EDUCATION & ACADEMIC HISTORY**
+
 Ph.D. in History University of California, Berkeley | Berkeley, CA | August 2026
 	 “Lineages and Empire: Network Analysis of Elite Marriage in Early Medieval China”
 	 
@@ -39,6 +40,7 @@ Magic, Religion, and Science: The Ancient and Medieval Worlds (Spring 2018)
 	T.A./Section Instructor
 ________________________________________
 **RESEARCH AND SCHOLARSHIP**
+
 New England Association for Asian Studies Conference 
 "Across the Yangzi River: Unsettled Elite Families of the Northern and Southern Dynasties" (Nov 2026)
 
@@ -49,6 +51,7 @@ Asia South Pacific Academic Conference
 "Khitan Sinification and Chinese Khitanization" (June 2011)
 ________________________________________
 **FELLOWSHIPS & AWARDS**
+
 Fulbright-Hayes Directed Dissertation Research Award Academia Sinica Institute of History and Philology – Taipei, Taiwan (June 2022 – March 2023)
 
 Foreign Language and Area Studies Scholarship University of California Berkeley – California, USA (Academic Year 2017-2018)
@@ -56,6 +59,7 @@ Foreign Language and Area Studies Scholarship University of California Berkeley 
 Foreign Language and Area Studies Scholarship KCP International Language Program – Tokyo, Japan (June 2017 – August 2017)
 ________________________________________
 **DIGITAL TOOLS AND COMPETENCIES**
+
 GIS
 GEPHI 
 Microsoft Access 
@@ -63,6 +67,7 @@ PYTHON
 NodeXL
 ________________________________________
 **LANGUAGES**
-Mandarin Chinese – Fluent
-Classical Chinese – Proficient 
-Japanese – Intermediate 
+
+* Mandarin Chinese – Fluent
+* Classical Chinese – Proficient 
+* Japanese – Intermediate 
