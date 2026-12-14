@@ -11,7 +11,6 @@ redirect_from:
 
 **EDUCATION & ACADEMIC HISTORY**
 Ph.D. in History University of California, Berkeley | Berkeley, CA | August 2026
-
 	 “Lineages and Empire: Network Analysis of Elite Marriage in Early Medieval China”
 	 
 Bachelor of Arts in History Reed College | Portland, OR | May 2011
