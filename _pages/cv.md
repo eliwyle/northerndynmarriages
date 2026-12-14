@@ -15,7 +15,8 @@ Ph.D. in History University of California, Berkeley | Berkeley, CA | August 2026
 	 
 Bachelor of Arts in History Reed College | Portland, OR | May 2011
 
------
+---
+
 **TEACHING EXPERIENCE**
 
 The Craft of History (Spring 2025)
@@ -39,21 +40,24 @@ Introduction to Chinese History from the Mongols to Mao (Spring 2019)
 Magic, Religion, and Science: The Ancient and Medieval Worlds (Spring 2018)
 	T.A./Section Instructor
 	
------
+---
+
 **RESEARCH AND SCHOLARSHIP**
 
 New England Association for Asian Studies Conference 
 
-	"Across the Yangzi River: Unsettled Elite Families of the Northern and Southern Dynasties" (Nov 2026)
+"Across the Yangzi River: Unsettled Elite Families of the Northern and Southern Dynasties" (Nov 2026)
 
 University of California Berkeley Dissertation 
 
-	"Lineages and Empire: Network Analysis of Elite Marriage in Early Medieval China" (Aug 2026)
+"Lineages and Empire: Network Analysis of Elite Marriage in Early Medieval China" (Aug 2026)
 
 Asia South Pacific Academic Conference
 
-	"Khitan Sinification and Chinese Khitanization" (June 2011)
------
+"Khitan Sinification and Chinese Khitanization" (June 2011)
+
+---
+
 **FELLOWSHIPS & AWARDS**
 
 Fulbright-Hayes Directed Dissertation Research Award Academia Sinica Institute of History and Philology – Taipei, Taiwan (June 2022 – March 2023)
@@ -62,7 +66,8 @@ Foreign Language and Area Studies Scholarship University of California Berkeley 
 
 Foreign Language and Area Studies Scholarship KCP International Language Program – Tokyo, Japan (June 2017 – August 2017)
 
------
+---
+
 **DIGITAL TOOLS AND COMPETENCIES**
 
 * GIS
@@ -71,7 +76,8 @@ Foreign Language and Area Studies Scholarship KCP International Language Program
 * PYTHON
 * NodeXL
   
------
+---
+
 **LANGUAGES**
 
 * Mandarin Chinese – Fluent
