@@ -60,11 +60,11 @@ Foreign Language and Area Studies Scholarship KCP International Language Program
 ________________________________________
 **DIGITAL TOOLS AND COMPETENCIES**
 
-GIS
-GEPHI 
-Microsoft Access 
-PYTHON
-NodeXL
+* GIS
+* GEPHI 
+* Microsoft Access 
+* PYTHON
+* NodeXL
 ________________________________________
 **LANGUAGES**
 
