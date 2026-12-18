@@ -12,48 +12,48 @@ I worked as a Graduate Student Instructor (GSI) or Teaching Assistant from Sprin
 
 Below are the classes for which I taught in reverse chronological order.
 
-## The Craft of History 
+## [The Craft of History](https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/history/#cb_history104) (HISTORY 104)
 ### Date: Spring 2025
 ### Professor: Carla Hesse
-### Role: Lead GSI 
+### Role: Lead GSI
 ======
 
-## Introduction to the History of the United States: Settlement to the Civil War
+## [Introduction to the History of the United States: Settlement to the Civil War](https://undergraduate.catalog.berkeley.edu/courses/1101071) (HISTORY 7A)
 ### Date: Fall 2024
 ### Professor: Trevor Jackson
 ### Role: GSI
 ======
 
-## Immigrants and Immigration as U.S. History
+## [Immigrants and Immigration as U.S. History](https://undergraduate.catalog.berkeley.edu/courses/1098771) (HISTORY 137AC)
 ### Date: Spring 2024
-### Professor: Shaivya Mishra 
+### Professor: Shaivya Mishra
 ### Role: GSI
 ======
 
-## Human Contexts and the Ethics of Data 
+## [Human Contexts and the Ethics of Data](https://undergraduate.catalog.berkeley.edu/courses/1577121) (HISTORY C184D / DATA C104)
 ### Dates: Spring 2021, Fall 2023
-### Professor: Cathryn Carson and Ari Edmundson 
+### Professor: Cathryn Carson and Ari Edmundson
 ### Role: GSI
 ======
-## Social History of the United States: 1865 to Present
+## [Social History of the United States: 1865 to Present](https://berkeleyguidearchive.github.io/2021-22/undergraduate/degree-programs/history/#cb_history131b) (HISTORY 131B)
 ### Date: Spring 2022
 ### Professor: Daniel Kelly
 ### Role: GSI
 ======
 
-## History of China: Origins to the Mongol Conquest
+## [History of China: Origins to the Mongol Conquest](https://berkeleyguidearchive.github.io/2020-21/undergraduate/degree-programs/history/#cb_history6a) (HISTORY 6A)
 ### Date: Fall 2020
 ### Professor: Nicolas Tackett
 ### Role: GSI
 ======
 
-## Origins of Western Civilization: Medieval Europe
+## [Origins of Western Civilization: Medieval Europe](https://berkeleyguidearchive.github.io/2019-20/undergraduate/degree-programs/history/#cb_history4b) (HISTORY 4B)
 ### Date: Spring 2020
 ### Professor: Geoffrey Koziol
 ### Role: GSI
 ======
 
-## Introduction to Chinese History from the Mongols to Mao
+## [Introduction to Chinese History from the Mongols to Mao](https://berkeleyguidearchive.github.io/2018-19/undergraduate/degree-programs/history/#cb_history6b) (HISTORY 6B)
 ### Date: Spring 2019
 ### Professor: Wen-hsin Yeh
 ### Role: GSI
