@@ -2,9 +2,9 @@
 title: "Across the Yangze River"
 collection: talks
 type: "Talk"
-permalink: /talks/2012-03-01-talk-1
+permalink: /talks/2026-11-14-across-the-yangze-river
 venue: "New England Regional Conference of the Association for Asian Studies, Smith College"
-date: 2012-03-01
+date: 2026-11-14
 location: "Northampton, MA, USA"
 ---
 
