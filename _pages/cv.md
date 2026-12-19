@@ -61,7 +61,7 @@ T.A./Section Instructor
 
 **New England Association for Asian Studies Conference**
 
-*Across the Yangzi River: Unsettled Elite Families of the Northern and Southern Dynasties* (Nov 2026\)
+*[Across the Yangzi River: Unsettled Elite Families of the Northern and Southern Dynasties](https://smith.file.force.com/sfc/dist/version/download/?oid=00Di0000000hMsA&ids=068S600000qkgmH&d=%2Fa%2FS600000AS8zN%2FJTAmVdF0Ro8j.OIxysDG2nwN97Y0Dd962C_bWx6QQZ8&asPdf=false)* (Nov 2026\)
 
 **University of California Berkeley Dissertation**
 
